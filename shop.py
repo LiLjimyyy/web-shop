@@ -19,6 +19,9 @@ def add_tax(price, rate=0.15):
 def apply_coupon(price):
     return max(price -5 , 0)
 
+def total_value(products):
+    return sum(p.price for p in products)
+
 # note
 # one
 # two
